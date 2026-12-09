@@ -1,0 +1,10 @@
+export { LibrarySystem } from "./library/LibrarySystem";
+export { UserFactory } from "./users/UserFactory";
+export { User, type UserType } from "./users/User";
+export { Student } from "./users/Student";
+export { Teacher } from "./users/Teacher";
+export { Book } from "./books/Book";
+export { BorrowTransaction } from "./borrowing/BorrowTransaction";
+export { NotificationService } from "./notifications/NotificationService";
+export type { OverdueObserver, OverdueNotice } from "./notifications/OverdueObserver";
+export { LibraryError } from "./errors/LibraryError";

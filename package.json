@@ -1,0 +1,24 @@
+{
+  "name": "smart-library-management-system",
+  "version": "1.0.0",
+  "description": "Library management system in TypeScript: Factory, Singleton and Observer patterns",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test \"tests/**/*.test.ts\""
+  },
+  "keywords": [
+    "oop",
+    "design-patterns",
+    "typescript"
+  ],
+  "author": "Hakim Athamnia",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}
